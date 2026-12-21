@@ -1,0 +1,22 @@
+name: ccreward
+type: remote
+dynamic:
+  tools: true
+meta:
+  category: finance
+  tags:
+    - finance
+    - credit-cards
+    - rewards
+    - remote
+about:
+  title: ccreward
+  description: Credit card rewards for India and Singapore. Points, miles or cashback per card, spend and merchant, plus merchant MCC lookup and transfer partners.
+  icon: https://ccreward.app/android-chrome-512x512.png
+remote:
+  transport_type: streamable-http
+  url: https://api.ccreward.app/mcp
+oauth:
+  - provider: ccreward
+    secret: ccreward.personal_access_token
+    env: CCREWARD_PERSONAL_ACCESS_TOKEN
